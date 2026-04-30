@@ -4,7 +4,7 @@
 # FROM eclipse-temurin:17-jre
 ARG BUILD_DATE
 # Image: registry.sg-vul-app.example/cart-service
-FROM amazoncorretto:21.0.4-alpine3.20
+FROM amazoncorretto:21-alpine
 LABEL org.opencontainers.image.title="cart-service-dev"
 ENV JAVA_TOOL_OPTIONS="-agentlib:jdwp=transport=dt_socket,server=y,suspend=n,address=*:5005"
 ENV SPRING_PROFILES_ACTIVE=local
