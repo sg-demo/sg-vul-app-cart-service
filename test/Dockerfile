@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # Service: cart-service
 # Owner: team-orders
-FROM amazoncorretto:21.0.5-al2023
+FROM amazoncorretto:21.0.8-al2023
 LABEL org.opencontainers.image.title="cart-service-test"
 ENV CI=true MAVEN_OPTS=-Xmx1g
 WORKDIR /build
